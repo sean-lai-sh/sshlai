@@ -102,7 +102,9 @@ function LandingInformation() {
         </p>
         <p>
           Sidequest(s):
-          <br />Eating around, photography, helping founders
+          <br />Eating around,{' '}
+          <AnimatedLink href="https://art.seanlai.co">photography</AnimatedLink>,
+          helping founders
         </p>
       </div>
     </div>
